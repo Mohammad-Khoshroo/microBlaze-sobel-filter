@@ -3,7 +3,7 @@
   <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.447651845" dirty="true">
     <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
   </configuration>
-  <configuration name="Release" id="xilinx.gnu.mb.exe.release.167787825">
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.167787825" dirty="true">
     <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
     <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
   </configuration>

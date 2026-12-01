@@ -20,3 +20,7 @@ platform generate -quick
 platform generate
 bsp reload
 bsp reload
+platform active {microblaze_sobel_filter_wrapper}
+platform active {microblaze_sobel_filter_wrapper}
+platform generate
+platform active {microblaze_sobel_filter_wrapper}

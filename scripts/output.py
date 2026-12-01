@@ -3,12 +3,13 @@ import numpy as np
 import matplotlib.pyplot as plt
 from PIL import Image
 
-COM_PORT = 'COM12' 
+COM_PORT = "COM5"
 BAUD_RATE = 115200
 
-WIDTH = 160        
+WIDTH = 160
 HEIGHT = 120
 TOTAL_PIXELS = WIDTH * HEIGHT
+
 
 def receive_image():
     try:
@@ -16,14 +17,14 @@ def receive_image():
         print(f"Connected to {COM_PORT}. Waiting for 'START_IMAGE'...")
 
         while True:
-            line = ser.readline().decode('utf-8', errors='ignore').strip()
+            line = ser.readline().decode("utf-8", errors="ignore").strip()
             if line == "START_IMAGE":
                 print("START_IMAGE received! Capturing pixels...")
                 break
 
         pixels = []
         while len(pixels) < TOTAL_PIXELS:
-            line = ser.readline().decode('utf-8', errors='ignore').strip()
+            line = ser.readline().decode("utf-8", errors="ignore").strip()
             if line.isdigit():
                 pixels.append(int(line))
 
@@ -33,9 +34,9 @@ def receive_image():
         img_array = np.array(pixels, dtype=np.uint8).reshape((HEIGHT, WIDTH))
 
         plt.figure(figsize=(6, 5))
-        plt.imshow(img_array, cmap='gray')
-        plt.title('Sobel Output (160x120)')
-        plt.axis('off')
+        plt.imshow(img_array, cmap="gray")
+        plt.title("Sobel Output (160x120)")
+        plt.axis("off")
         plt.show()
 
         output_img = Image.fromarray(img_array)
@@ -45,5 +46,6 @@ def receive_image():
     except Exception as e:
         print(f"Error: {e}")
 
-if __name__ == '__main__':
+
+if __name__ == "__main__":
     receive_image()
