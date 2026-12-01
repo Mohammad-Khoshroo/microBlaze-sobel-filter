@@ -24,3 +24,6 @@ platform active {microblaze_sobel_filter_wrapper}
 platform active {microblaze_sobel_filter_wrapper}
 platform generate
 platform active {microblaze_sobel_filter_wrapper}
+platform generate
+platform active {microblaze_sobel_filter_wrapper}
+platform generate -domains 
