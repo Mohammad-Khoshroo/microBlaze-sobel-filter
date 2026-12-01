@@ -99,7 +99,7 @@ int main() {
     xil_printf("Sobel execution cycles: %u\r\n", sw_cycles);
 
     /* Transmit the filtered image over UART to Python output script */
-    send_image_over_uart();
+    // send_image_over_uart();
 
     cleanup_platform();
     return 0;
